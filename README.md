@@ -1,195 +1,164 @@
-# ♟️ Whimsical 3D Chess Game
+# 🏓 3D Ping Pong Game
 
-A browser-based **3D Chess Game** built with **React**, **Three.js**, **WebGL**, and **Vite**.
+An interactive, browser-based **3D Table Tennis Simulator** built with modern web technologies.
 
-Experience chess in a charming low-poly meadow where expressive 3D characters replace traditional pieces. Play against an AI with adjustable difficulty, enjoy smooth animations, track move history, and explore an immersive WebGL environment designed for both beginners and experienced players.
+Play exciting table tennis matches against an AI opponent with realistic ball physics, multiple visual themes, live match statistics, and smooth mouse/touch controls—all directly in your browser.
 
 ---
 
 ## 🚀 Overview
 
-**Whimsical 3D Chess Game** reimagines the classic game with a vibrant 3D world, animated character-inspired chess pieces, and an intuitive interface. Built using modern web technologies, it demonstrates advanced Three.js rendering, raycasting interactions, React state management, and AI-powered gameplay.
+This project demonstrates real-time 3D game development using modern browser technologies.
+
+### Highlights
+
+- 🏓 Realistic Ping Pong Gameplay
+- 🤖 AI Opponent
+- 🎮 Mouse & Touch Controls
+- 🎨 Multiple Visual Themes
+- 📊 Live Match Statistics
+- ⚡ Smooth Real-Time Physics
 
 ---
 
 ## ✨ Features
 
-### ♟️ Stylized 3D Chess Set
+### 🎮 Interactive Gameplay
 
-- 👑 Expressive 3D King
-- 👸 Animated Queen
-- 🧙 Bishop
-- 🐴 Knight
-- 🏰 Rook
-- 🚶 Pawn
+- Play against a CPU opponent
+- Mouse, touch, and keyboard controls
+- Smooth paddle movement
+- Realistic ball physics
 
-### 🌼 Beautiful Low-Poly Environment
+### 🎨 Multiple Themes
 
-- Grassy meadow
-- Trees and flowers
-- Outdoor lighting
-- Animated scenery
-- Smooth camera movement
+Switch between beautiful game styles:
 
-### 🏰 Captured Piece Cages
+- 🔵 Classic
+- 🔥 Inferno
+- 🪩 Party
+- 👾 Retro
+- 🌊 Zen
 
-- Dedicated 3D holding areas
-- Animated captured-piece placement
-- Visual game progression
+### 📊 Live Statistics
 
----
+Track your performance in real time:
 
-## 🤖 AI Opponent
+- Rally Count
+- Best Rally
+- Top Ball Speed
+- Aces
+- Winning Streaks
 
-Choose your preferred playing strength with adjustable ELO levels.
+### 🏆 Competitive Match System
 
-| Difficulty | Approx. Rating |
-|------------|---------------:|
-| 🟢 Beginner | 200 |
-| 🔵 Novice | 600 |
-| 🟡 Club | 1200 |
-| 🟠 Expert | 1800 |
-| 🔴 Master | 2400 |
-| ⚫ Grandmaster | 3200 |
+- Scoreboard
+- Set-based gameplay
+- AI opponent
+- Match progress tracking
 
 ---
 
-## 🎮 Game Features
+## 🛠 Technologies Used
 
-- Interactive 3D chessboard
-- Click-to-move controls
-- Move validation
-- Undo moves
-- New game reset
-- Turn indicator
-- Move history
-- Smooth piece animations
-- Camera orbit controls
-
----
-
-## 🛠️ Tech Stack
-
-- React
-- Vite
-- Three.js
-- WebGL
-- JavaScript (ES6+)
 - HTML5
 - CSS3
+- JavaScript (ES6+)
+- Three.js
+- WebGL
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-whimsical-3d-chess/
-│
-├── public/
-│   └── models/
-│
-├── src/
-│   ├── components/
-│   │   ├── Board3D.jsx
-│   │   ├── DifficultyControl.jsx
-│   │   └── GameHUD.jsx
-│   │
-│   ├── game/
-│   │   ├── aiEngine.js
-│   │   └── chessRules.js
-│   │
-│   ├── App.jsx
-│   └── main.jsx
+3d-ping-pong-game/
 │
 ├── index.html
+├── scene.js
 ├── package.json
-├── vite.config.js
-└── README.md
+├── package-lock.json
+├── run.bat
+├── README.md
+└── .gitignore
 ```
 
 ---
 
-## ⚙️ Installation
+## 🚀 Installation
 
-### Clone the Repository
-
-```bash
-git clone https://github.com/rsamwilson2323-cloud/whimsical-3d-chess-game.git
-```
-
-### Navigate to the Project
+Clone the repository:
 
 ```bash
-cd whimsical-3d-chess-game
+git clone https://github.com/rsamwilson2323-cloud/3d-ping-pong-game.git
 ```
 
-### Install Dependencies
+Open the project folder:
+
+```bash
+cd 3d-ping-pong-game
+```
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### Start Development Server
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open your browser:
+---
 
-```
-http://localhost:5173
-```
+## 🕹️ Controls
+
+- 🖱 Mouse — Move Paddle
+- 👆 Touch — Mobile Controls
+- ⌨️ Space — Serve Ball
 
 ---
 
-## 🎯 Controls
+## 🎨 Themes
 
-| Action | Control |
-|--------|---------|
-| Select Piece | Left Click |
-| Move Piece | Click Target Square |
-| Rotate Camera | Mouse Drag |
-| Zoom | Mouse Wheel |
-| Undo Move | Undo Button |
-| Start New Match | New Game Button |
+Choose from five unique visual styles:
+
+- Classic
+- Inferno
+- Party
+- Retro
+- Zen
 
 ---
 
-## 🕹️ How to Play
+## 📸 Preview
 
-1. Select an AI difficulty.
-2. Click one of your pieces to highlight valid moves.
-3. Click a destination square to move.
-4. Watch captured pieces move into their holding cages.
-5. Use **Undo** to experiment with different strategies.
-6. Start a **New Game** anytime.
+> Interactive 3D ping pong game featuring AI gameplay, dynamic themes, real-time statistics, and smooth animations.
+
+*(Add screenshots or GIFs here.)*
 
 ---
 
 ## 🎯 Use Cases
 
-- Learn and practice chess
-- Explore Three.js 3D rendering
-- Study React + WebGL integration
-- Learn raycasting interactions
-- Portfolio-ready browser game
-- Educational chess application
+- 🎮 Browser Gaming
+- 📚 JavaScript Learning
+- 🌐 Three.js Showcase
+- 💼 Portfolio Project
+- 🎓 Computer Graphics Demo
 
 ---
 
-## 🚀 Future Improvements
+## 🚧 Future Enhancements
 
-- 👥 Online multiplayer
-- ♟️ Stockfish integration
-- 🎵 Sound effects & music
-- 🏆 Match statistics
-- 📜 PGN import/export
-- ⏱️ Chess clock
-- 🎥 Cinematic camera modes
-- 🎨 Additional board themes
-- 📱 Mobile touch controls
-- 🌐 Online matchmaking
+- 🌍 Online Multiplayer
+- 🎵 Sound Effects & Music
+- 🏅 Tournament Mode
+- 🎮 Difficulty Levels
+- 📱 Mobile Optimization
+- 🥇 Global Leaderboard
 
 ---
 
@@ -199,14 +168,12 @@ http://localhost:5173
 
 AI & Full-Stack Developer
 
-- AI Applications
-- Computer Vision
-- 3D Web Graphics
-- Web Development
+- 🌐 GitHub: https://github.com/rsamwilson2323-cloud
+- 💼 LinkedIn: https://www.linkedin.com/in/sam-wilson-14b554385
 
 ---
 
-## 📄 License
+## 📜 License
 
 Licensed under the **MIT License**.
 
@@ -218,12 +185,7 @@ Feel free to use, modify, and distribute this project.
 
 If you enjoyed this project:
 
-⭐ Star this repository
-
-🍴 Fork it
-
-🐞 Report bugs
-
-💡 Suggest improvements
-
-Enjoy the game and happy playing! ♟️
+- ⭐ Star the repository
+- 🍴 Fork it
+- 🧠 Contribute improvements
+- 💬 Share your feedback
