@@ -1,45 +1,46 @@
 @echo off
-title Omma Project Launcher
+title 3D Ping Pong Game Launcher
 color 0A
 
-cd /d "%~dp0"
-
-echo ============================================
-echo        Starting Project...
-echo ============================================
+echo ==============================================
+echo           3D Ping Pong Game Launcher
+echo ==============================================
 echo.
+
+:: Go to script directory
+cd /d "%~dp0"
 
 :: Check Node.js
 where node >nul 2>&1
 if errorlevel 1 (
-    echo.
-    echo ERROR: Node.js is not installed.
+    echo [ERROR] Node.js is not installed.
     echo Download it from: https://nodejs.org/
     pause
     exit /b
 )
 
-:: Install dependencies
-if not exist "node_modules" (
-    echo Installing dependencies...
-    call npm install
+:: Check npm
+where npm >nul 2>&1
+if errorlevel 1 (
+    echo [ERROR] npm is not installed.
+    pause
+    exit /b
+)
 
-    if errorlevel 1 (
-        echo.
-        echo Failed to install dependencies.
-        pause
-        exit /b
-    )
+echo Installing dependencies...
+call npm install
+
+if errorlevel 1 (
+    echo.
+    echo Installation failed.
+    pause
+    exit /b
 )
 
 echo.
-echo Launching development server...
+echo Starting development server...
 echo.
 
-:: Open browser after a short delay
-start "" cmd /c "timeout /t 5 /nobreak >nul && start http://localhost:5173"
-
-:: Start dev server
 call npm run dev
 
 pause
