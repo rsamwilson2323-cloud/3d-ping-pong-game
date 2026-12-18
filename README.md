@@ -1,23 +1,27 @@
 # 🏓 3D Ping Pong Game
 
-An interactive, browser-based **3D Table Tennis Simulator** built with modern web technologies.
+An interactive, browser-based **3D Table Tennis Simulator** built using modern web technologies.
 
-Play exciting table tennis matches against an AI opponent with realistic ball physics, multiple visual themes, live match statistics, and smooth mouse/touch controls—all directly in your browser.
+Challenge an intelligent CPU opponent in an exciting real-time ping pong match! Experience realistic ball physics, smooth paddle movements, multiple visual themes, live match statistics, and responsive controls — all directly in your browser.
 
 ---
 
 ## 🚀 Overview
 
-This project demonstrates real-time 3D game development using modern browser technologies.
+3D Ping Pong Game is a single-player 3D table tennis experience where a human player competes against a CPU-controlled opponent.
+
+The game features real-time gameplay, dynamic animations, competitive scoring, and multiple visual environments to create an engaging table tennis experience.
 
 ### Highlights
 
-- 🏓 Realistic Ping Pong Gameplay
-- 🤖 AI Opponent
-- 🎮 Mouse & Touch Controls
-- 🎨 Multiple Visual Themes
+- 🏓 Real-Time Human vs CPU Gameplay
+- 🤖 Intelligent CPU Opponent
+- 🎮 Mouse, Touch & Keyboard Controls
+- ⚡ Realistic Ball Physics
+- 🎨 Five Unique Visual Themes
 - 📊 Live Match Statistics
-- ⚡ Smooth Real-Time Physics
+- 🏆 Competitive Scoring System
+- 🌐 Browser-Based 3D Experience
 
 ---
 
@@ -25,24 +29,32 @@ This project demonstrates real-time 3D game development using modern browser tec
 
 ### 🎮 Interactive Gameplay
 
-- Play against a CPU opponent
-- Mouse, touch, and keyboard controls
-- Smooth paddle movement
-- Realistic ball physics
+- Play live matches against a CPU opponent.
+- Smooth and responsive paddle movement.
+- Real-time ball movement and collision physics.
+- Interactive serving system.
+- Mouse, touch, and keyboard controls.
 
-### 🎨 Multiple Themes
+### 🤖 CPU Opponent
 
-Switch between beautiful game styles:
+- AI-controlled opponent paddle.
+- Automated ball tracking and response.
+- Real-time competitive gameplay.
+- Human vs CPU match system.
 
-- 🔵 Classic
-- 🔥 Inferno
-- 🪩 Party
-- 👾 Retro
-- 🌊 Zen
+### 🎨 Multiple Visual Themes
 
-### 📊 Live Statistics
+Choose from five different visual environments:
 
-Track your performance in real time:
+- 🔵 **Classic** – Traditional table tennis atmosphere.
+- 🔥 **Inferno** – Fiery visual experience.
+- 🪩 **Party** – Colorful neon environment.
+- 👾 **Retro** – Classic arcade-inspired design.
+- 🌊 **Zen** – Calm and relaxing atmosphere.
+
+### 📊 Live Match Statistics
+
+Monitor your performance during gameplay:
 
 - Rally Count
 - Best Rally
@@ -52,10 +64,11 @@ Track your performance in real time:
 
 ### 🏆 Competitive Match System
 
-- Scoreboard
-- Set-based gameplay
-- AI opponent
-- Match progress tracking
+- Live scoreboard.
+- Set-based gameplay.
+- Human vs CPU scoring.
+- Match progress tracking.
+- Real-time score updates.
 
 ---
 
@@ -85,80 +98,89 @@ Track your performance in real time:
 
 ---
 
-## 🚀 Installation
+## 🚀 Installation & Setup
 
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/rsamwilson2323-cloud/3d-ping-pong-game.git
 ```
 
-Open the project folder:
+### 2. Navigate to the Project Folder
 
 ```bash
 cd 3d-ping-pong-game
 ```
 
-Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
----
-
-## 🕹️ Controls
-
-- 🖱 Mouse — Move Paddle
-- 👆 Touch — Mobile Controls
-- ⌨️ Space — Serve Ball
+Open the local development URL displayed in your terminal to start playing.
 
 ---
 
-## 🎨 Themes
+## 🕹️ Game Controls
 
-Choose from five unique visual styles:
-
-- Classic
-- Inferno
-- Party
-- Retro
-- Zen
+| Control | Action |
+|---|---|
+| 🖱️ Mouse | Move Player Paddle |
+| 👆 Touch | Mobile Paddle Control |
+| ⌨️ Space | Serve the Ball |
 
 ---
 
-## 📸 Preview
+## 🎨 Available Themes
 
-> Interactive 3D ping pong game featuring AI gameplay, dynamic themes, real-time statistics, and smooth animations.
+| Theme | Experience |
+|---|---|
+| 🔵 Classic | Traditional |
+| 🔥 Inferno | Fiery |
+| 🪩 Party | Neon & Colorful |
+| 👾 Retro | Arcade |
+| 🌊 Zen | Relaxing |
 
-*(Add screenshots or GIFs here.)*
+---
+
+## 📸 Game Preview
+
+Experience a 3D table tennis match featuring:
+
+- Human vs CPU gameplay.
+- Interactive 3D table and paddles.
+- Dynamic ball movement.
+- Multiple visual environments.
+- Live scoreboard and match statistics.
 
 ---
 
 ## 🎯 Use Cases
 
-- 🎮 Browser Gaming
+- 🎮 Browser-Based Gaming
 - 📚 JavaScript Learning
-- 🌐 Three.js Showcase
-- 💼 Portfolio Project
-- 🎓 Computer Graphics Demo
+- 🌐 Three.js & WebGL Showcase
+- 💼 Developer Portfolio Project
+- 🎓 Computer Graphics Demonstration
+- ⚙️ Real-Time Physics Simulation
 
 ---
 
 ## 🚧 Future Enhancements
 
-- 🌍 Online Multiplayer
-- 🎵 Sound Effects & Music
+- 🎵 Sound Effects & Background Music
 - 🏅 Tournament Mode
-- 🎮 Difficulty Levels
-- 📱 Mobile Optimization
+- 🎮 Multiple CPU Difficulty Levels
+- 📱 Enhanced Mobile Optimization
 - 🥇 Global Leaderboard
+- 🌍 Optional Online Multiplayer
 
 ---
 
@@ -185,7 +207,9 @@ Feel free to use, modify, and distribute this project.
 
 If you enjoyed this project:
 
-- ⭐ Star the repository
-- 🍴 Fork it
-- 🧠 Contribute improvements
-- 💬 Share your feedback
+- ⭐ Star the repository.
+- 🍴 Fork the project.
+- 🧠 Contribute improvements.
+- 💬 Share your feedback.
+
+**Enjoy playing 3D Ping Pong! 🏓**
